@@ -4,6 +4,7 @@ import path from "path";
 import { defineConfig } from "vite";
 var stdin_default = defineConfig(() => {
   return {
+    base: "/TeamMate/",
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {

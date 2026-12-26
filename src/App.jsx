@@ -42,7 +42,7 @@ const ProtectedRoute = ({ children }) => {
 export default function App() {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Suspense fallback={<div className="p-6 text-sm text-slate-500" role="status">Loading page…</div>}>
         <Routes>
           {/* Auth Layout Routes */}
