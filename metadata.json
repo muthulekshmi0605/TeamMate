@@ -1,0 +1,6 @@
+{
+  "name": "Teammate",
+  "description": "Find the Right People. Build Better Projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Skill-based teammate discovery", "Project collaboration workspace"]
+}
